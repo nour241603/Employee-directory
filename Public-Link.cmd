@@ -83,5 +83,6 @@ echo.
 echo  KEEP THIS WINDOW OPEN while people use the link. Closing it stops the link.
 echo  If Windows asks about the firewall, click Allow.
 echo.
-"%CF%" tunnel --url http://127.0.0.1:8088
+rem --protocol http2: uses normal HTTPS instead of UDP (QUIC), which some networks block.
+"%CF%" tunnel --protocol http2 --url http://127.0.0.1:8088
 pause
